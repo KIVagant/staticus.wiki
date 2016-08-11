@@ -2,8 +2,8 @@ I have a todo-list, here is the main goals (without priority):
 
 - PHP-client library for Staticus API
 - Feature: add a Database layer (with Redis or Mongo adapter by default).
-- - Save each modify request as log to Database layer.
-- - Save meta-information about each created resource: how?, who asked? ...
+    - Save each modify request as log to Database layer.
+    - Save meta-information about each created resource: how?, who asked? ...
 - Feature: clone exist resource to another path.
 - Feature: add config attribute: do not make versions (backups).
 - Feature: separate configurations for each namespace, extended from the common configuration.
